@@ -302,9 +302,13 @@ npm run build
 
 > Add screenshots of your running application to a `docs/screenshots/` folder after launching locally:
 >
-> - **Dashboard Overview:** `![Dashboard Overview](docs/screenshots/dashboard.png)`
-> - **Applications Table & Card Views:** `![Applications Management](docs/screenshots/applications.png)`
-> - **Add / Edit Application Modal:** `![Application Form Modal](docs/screenshots/modal.png)`
+> - **Dashboard Overview:** '<img width="1920" height="1080" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/07b4d560-14ba-4113-8553-39a0a1314297" />'
+
+> - **Applications Table & Card Views:** `<img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/cfb5e676-3eb5-4899-857c-8b4b15171cee" />'
+
+> - **Add / Edit Application Modal:** `<img width="1920" height="1080" alt="Screenshot (11)" src="https://github.com/user-attachments/assets/9c7db721-f3c4-42e7-9b70-1e783e5ba566" />'
+> - **Add /  Application Modal:**'<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/6282c098-306f-4dd0-9394-77558ce9bfe2" />'
+
 
 ---
 
